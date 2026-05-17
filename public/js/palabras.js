@@ -1,0 +1,47 @@
+const bancParaules = [
+    // --- CATEGORÍA: Animales del viaje 🦒 (14 palabras) ---
+    { paraula: "CAMELLO", categoria: "Animales del viaje 🦒", Image: "camello.jpg", info: "Tiene jorobas en la espalda para guardar grasa y poder cruzar los desiertos sin cansarse." },
+    { paraula: "PINGUINO", categoria: "Animales del viaje 🦒", Image: "pinguino.jpg", info: "Un ave con traje que no vuela, pero nada genial y camina de forma divertida por el hielo." },
+    { paraula: "JIRAFA", categoria: "Animales del viaje 🦒", Image: "jirafa.jpg", info: "Tiene el cuello más largo del mundo para alcanzar las hojas más altas y ricas de los árboles." },
+    { paraula: "CANGURO", categoria: "Animales del viaje 🦒", Image: "canguro.jpg", info: "Da saltos gigantescos con sus patas traseras y lleva a su bebé dentro de una bolsa en su barriga." },
+    { paraula: "TUCAN", categoria: "Animales del viaje 🦒", Image: "tucan.jpg", info: "Un pájaro de la selva con un pico gigantesco y lleno de colores brillantes y hermosos." },
+    { paraula: "GUEPARDO", categoria: "Animales del viaje 🦒", Image: "guepardo.jpg", info: "¡Es el animal terrestre más rápido del mundo! Corre casi tanto como un coche de carreras." },
+    { paraula: "PANDA", categoria: "Animales del viaje 🦒", Image: "panda.jpg", info: "Un osito blanco y negro de China que se pasa casi todo el día comiendo cañas de bambú." },
+    { paraula: "COCODRILO", categoria: "Animales del viaje 🦒", Image: "cocodrilo.jpg", info: "Un reptil con escamas duras y dientes afilados que se esconde flotando en los ríos de la selva." },
+    { paraula: "FLAMENCO", categoria: "Animales del viaje 🦒", Image: "flamenco.jpg", info: "Un ave muy elegante de color rosa que puede quedarse dormida apoyada sobre una sola pata." },
+    { paraula: "MORSA", categoria: "Animales del viaje 🦒", Image: "morsa.jpg", info: "Vive en los mares helados, tiene mucho bigote y dos colmillos de marfil larguísimos." },
+    { paraula: "SURICATA", categoria: "Animales del viaje 🦒", Image: "suricata.jpg", info: "Un animalito pequeño del desierto que se pone de pie como un soldado para vigilar si viene peligro." },
+    { paraula: "LEMUR", categoria: "Animales del viaje 🦒", Image: "lemur.jpg", info: "Tiene unos ojos enormes para ver de noche y una cola larga con anillos blancos y negros." },
+    { paraula: "CEBRA", categoria: "Animales del viaje 🦒", Image: "cebra.jpg", info: "Un animal salvaje africano que es pariente del caballo pero va vestido con rayas blancas y negras." },
+    { paraula: "ÑANDU", categoria: "Animales del viaje 🦒", Image: "niandu.jpg", info: "Un ave gigante de América que no vuela, pero corre muy deprisa. ¡Se escribe con Ñ!" },
+
+    // --- CATEGORÍA: Lugares famosos 🏛️ (13 palabras) ---
+    { paraula: "EGIPTO", categoria: "Lugares famosos 🏛️", Image: "egiptO.jpg", info: "Un país misterioso donde construyeron pirámides de roca gigantes para esconder a las momias." },
+    { paraula: "PARIS", categoria: "Lugares famosos 🏛️", Image: "paris.jpg", info: "La hermosa ciudad europea donde se encuentra la Torre Eiffel, ¡que mide como un edificio gigante!" },
+    { paraula: "ROMA", categoria: "Lugares famosos 🏛️", Image: "roma.jpg", info: "Una ciudad muy antigua donde hacían luchas de gladiadores dentro de un estadio llamado Coliseo." },
+    { paraula: "CHINA", categoria: "Lugares famosos 🏛️", Image: "china.jpg", info: "Un país gigante donde los emperadores construyeron una Muralla tan larga que se ve desde el espacio." },
+    { paraula: "AMAZONAS", categoria: "Lugares famosos 🏛️", Image: "amazonas.jpg", info: "El río más ancho y largo de la Tierra, que cruza una selva gigante llena de misterios." },
+    { paraula: "PIRAMIDE", categoria: "Lugares famosos 🏛️", Image: "piramide.jpg", info: "Grandes monumentos de piedra con forma de triángulo donde los antiguos faraones guardaban tesoros." },
+    { paraula: "CASTILLO", categoria: "Lugares famosos 🏛️", Image: "castillo.jpg", info: "Fortalezas de piedra medievales con torres altas donde vivían los reyes, caballeros y princesas." },
+    { paraula: "ACROPOLIS", categoria: "Lugares famosos 🏛️", Image: "acropolis.jpg", info: "Una ciudad sagrada muy antigua construida en lo alto de una colina de rocas en Grecia." },
+    { paraula: "ESTATUA", categoria: "Lugares famosos 🏛️", Image: "estatua.jpg", info: "Monumentos gigantes de piedra o metal hechos para recordar a personajes de la historia, como la de la Libertad." },
+    { paraula: "BIGBEN", categoria: "Lugares famosos 🏛️", Image: "bigben.jpg", info: "La torre con el reloj de cuatro caras más famoso del mundo, situada en la ciudad de Londres." },
+    { paraula: "COLISEO", categoria: "Lugares famosos 🏛️", Image: "coliseo.jpg", info: "Un anfiteatro circular gigante de Italia donde los romanos se reunían para ver espectáculos." },
+    { paraula: "RUINAS", categoria: "Lugares famosos 🏛️", Image: "ruinas.jpg", info: "Restos de ciudades de piedra muy antiguas de los incas o mayas que se quedaron escondidas en la selva." },
+    { paraula: "PALACIO", categoria: "Lugares famosos 🏛️", Image: "palacio.jpg", info: "Casas gigantes, lujosas y con preciosos jardines donde viven las familias reales del mundo." },
+
+    // --- CATEGORÍA: Herramientas de viaje 🎒 (13 palabras) ---
+    { paraula: "BRUJULA", categoria: "Herramientas de viaje 🎒", Image: "brujula.jpg", info: "Un aparato con una aguja imantada que siempre señala dónde está el Norte para no perderse jamás." },
+    { paraula: "CANTIMPLORA", categoria: "Herramientas de viaje 🎒", Image: "cantimplora.jpg", info: "Una botella especial y muy resistente que lleva el explorador para tener agua fresca en el viaje." },
+    { paraula: "PRISMATICOS", categoria: "Herramientas de viaje 🎒", Image: "prismaticos.jpg", info: "Unos lentes dobles que sirven para ver cosas que están muy, muy lejos, como aves o barcos piratas." },
+    { paraula: "LINTERNA", categoria: "Herramientas de viaje 🎒", Image: "linterna.jpg", info: "Un aparato de mano que nos da luz usando pilas para poder investigar dentro de las cuevas oscuras." },
+    { paraula: "PASAPORTE", categoria: "Herramientas de viaje 🎒", Image: "pasaporte.jpg", info: "Un librito con nuestra foto donde los policías de cada país nos ponen un sello al viajar." },
+    { paraula: "LUPA", categoria: "Herramientas de viaje 🎒", Image: "lupa.jpg", info: "Un cristal redondo con mango que hace que las huellas de animales o los mapas viejos se vean gigantes." },
+    { paraula: "MALETA", categoria: "Herramientas de viaje 🎒", Image: "maleta.jpg", info: "La caja con asa donde guardamos y ordenamos toda nuestra ropa y zapatos antes de subir al avión." },
+    { paraula: "IMPERMEABLE", categoria: "Herramientas de viaje 🎒", Image: "impermeable.jpg", info: "Una chaqueta de plástico especial que no deja pasar el agua cuando nos pilla una tormenta." },
+    { paraula: "EQUIPAJE", categoria: "Herramientas de viaje 🎒", Image: "equipaje.jpg", info: "El conjunto de maletas y mochilas que preparamos con ilusión antes de salir a recorrer el mundo." },
+    { paraula: "ALMANAQUE", categoria: "Herramientas de viaje 🎒", Image: "almanaque.jpg", info: "Un libro o calendario que sirve para saber en qué día, mes y año nos encontramos de la ruta." },
+    { paraula: "BITACORA", categoria: "Herramientas de viaje 🎒", Image: "bitacora.jpg", info: "El cuaderno especial donde el capitán del barco apunta todo lo que ocurre durante la aventura." },
+    { paraula: "CAMARA", categoria: "Herramientas de viaje 🎒", Image: "camara.jpg", info: "Una herramienta mágica que sirve para congelar un momento en una fotografía y recordar los paisajes del viaje." },
+    { paraula: "PAÑUELO", categoria: "Herramientas de viaje 🎒", Image: "panuelo.jpg", info: "Una tela suave que se pone en el cuello o la cabeza para protegerse del fuerte sol del desierto. ¡Lleva la Ñ!" }
+];

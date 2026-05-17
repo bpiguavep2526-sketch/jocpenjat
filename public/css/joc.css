@@ -1,0 +1,108 @@
+/* ==========================================================================
+   ESTILS EXCLUSIUS DEL TAULER DE JOC
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    font-family: 'Comic Sans MS', 'Chalkboard SE', 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e0f7fa; 
+    color: #2c3e50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+#pantalla-joc {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background: #f1f8e9;
+    padding: 12px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    font-size: 1rem;
+    border: 2px dashed #c5e1a5;
+}
+
+header strong, header output {
+    color: #33691e;
+}
+
+#contenidor-dibuix {
+    background-color: #fafafa;
+    border: 2px solid #eeeeee;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#mask-paraula {
+    font-size: 32px;
+    letter-spacing: 12px;
+    margin: 25px 0;
+    font-weight: bold;
+    color: #004d40;
+}
+
+/* El abecedario en cuadrícula */
+#abecedari {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin-top: 25px;
+    padding: 10px;
+}
+
+.boto-lletra {
+    background-color: #2196f3;
+    color: white;
+    font-size: 1.4rem;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #1565c0;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.boto-lletra:active {
+    transform: translateY(2px);
+}
+
+.boto-lletra:disabled {
+    color: white;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+    opacity: 0.8;
+}
+.boto-lletra.correcte {
+            background-color: #4caf50 !important; /* Verde */
+            color: white !important;
+        }
+        .boto-lletra.incorrecte {
+            background-color: #e53935 !important; /* Rojo */
+            color: white !important;
+        }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

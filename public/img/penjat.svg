@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="250" style="background: #fff; border: 1px dashed #ccc; border-radius: 8px;">
+    <style>
+        .peça-penjat {
+            stroke: #333;
+            stroke-width: 4;
+            stroke-linecap: round;
+            fill: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+    </style>
+
+    <path id="error-1" class="peça-penjat" d="M 20 230 L 100 230 M 40 230 L 40 20" />
+    
+    <path id="error-2" class="peça-penjat" d="M 40 20 L 140 20 M 40 60 L 80 20" />
+    
+    <path id="error-3" class="peça-penjat" d="M 140 20 L 140 50" />
+    
+    <circle id="error-4" class="peça-penjat" cx="140" cy="70" r="20" />
+    
+    <path id="error-5" class="peça-penjat" d="M 140 90 L 140 160" />
+    
+    <path id="error-6" class="peça-penjat" d="M 140 110 L 110 140 M 140 110 L 170 140" />
+    
+    <path id="error-7" class="peça-penjat" d="M 140 160 L 110 200 M 140 160 L 170 200" />
+</svg>
